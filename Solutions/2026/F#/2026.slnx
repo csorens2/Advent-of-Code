@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Libraries/">
+    <File Path="Libraries/BaseProgram.txt" />
+    <Project Path="Libraries/Day1/Day1.fsproj" Id="747659e9-d5cd-4681-a8e3-594ea061fbf0" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <File Path="Tests/BaseTests.txt" />
+    <Project Path="Tests/Day1-Tests/Day1-Tests.fsproj" Id="5262038c-a0bc-4a68-b0f7-197776db3037" />
+  </Folder>
+</Solution>
