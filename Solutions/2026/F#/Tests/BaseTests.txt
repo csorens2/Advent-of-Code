@@ -6,7 +6,7 @@ open <>
 [<Fact>]
 let ``Part1 Example`` () = 
     let input = ParseInput("Example1.txt")
-    Assert.Equal(, Part1 input)
+    Assert.Equal(0, Part1 input)
 
 [<Fact>]
 let ``Part1 Input`` () = 
