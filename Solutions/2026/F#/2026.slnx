@@ -3,10 +3,12 @@
     <File Path="Libraries/BaseProgram.txt" />
     <Project Path="Libraries/Day1/Day1.fsproj" Id="747659e9-d5cd-4681-a8e3-594ea061fbf0" />
     <Project Path="Libraries/Day2/Day2.fsproj" Id="42556850-a221-4407-818d-93ee47221fc5" />
+    <Project Path="Libraries/Day3/Day3.fsproj" Id="414ae4b2-d265-4e0c-8aca-ace1320e95af" />
   </Folder>
   <Folder Name="/Tests/">
     <File Path="Tests/BaseTests.txt" />
     <Project Path="Tests/Day1-Tests/Day1-Tests.fsproj" Id="5262038c-a0bc-4a68-b0f7-197776db3037" />
     <Project Path="Tests/Day2-Tests/Day2-Tests.fsproj" Id="d34e980a-dcdd-4714-9dc0-409ec11d6fc9" />
+    <Project Path="Tests/Day3-Tests/Day3-Tests.fsproj" Id="ee456e7c-3076-47c4-91f7-925a26fa6172" />
   </Folder>
 </Solution>
